@@ -1,8 +1,14 @@
+
 # StudyFlow
+
+<p align="center">
+  <img src="public/screenshots/dashboard.png" alt="StudyFlow Dashboard" width="100%">
+</p>
 
 A student productivity and AI-powered learning application built with React, TypeScript, and Python.
 
 StudyFlow combines academic organization tools with AI-assisted learning to make studying more manageable.
+
 
 ## Features
 
