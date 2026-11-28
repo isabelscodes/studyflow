@@ -1,0 +1,34 @@
+
+# Dependencies
+node_modules/
+
+# Production builds
+dist/
+coverage/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+venv/
+.venv/
+backend/venv/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
